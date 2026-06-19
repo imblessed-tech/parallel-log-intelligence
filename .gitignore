@@ -1,0 +1,32 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Coverage reports
+.coverage
+htmlcov/
+coverage.xml
+.cov/
+
+# Raw dataset files
+data/access.log
+data/*.log
+
+# Reports and CLI outputs
+reports/*.png
+reports/*.json
+output/*.json
+
+# IDEs and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
